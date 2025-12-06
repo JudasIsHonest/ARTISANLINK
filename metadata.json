@@ -1,0 +1,7 @@
+{
+  "name": "ProLink",
+  "description": "Connect with skilled and verified artisans instantly. Find plumbers, electricians, and more in your area.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
